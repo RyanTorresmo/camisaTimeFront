@@ -1,0 +1,50 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+  <div class="container">
+
+    <!-- Logo / Título -->
+    <a class="navbar-brand fw-bold" routerLink="/">
+      Estoque Esportivo
+    </a>
+
+    <!-- Botão responsivo (mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a 
+            class="nav-link" 
+            routerLink="/home"
+            routerLinkActive="active"
+            [routerLinkActiveOptions]="{ exact: true }">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a 
+            class="nav-link" 
+            routerLink="/camisas"
+            routerLinkActive="active">
+            Camisas
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a 
+            class="nav-link" 
+            routerLink="/chuteiras"
+            routerLinkActive="active">
+            Chuteiras
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
